@@ -1,0 +1,18 @@
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "dark"
+primaryColor = "#2563eb"
+backgroundColor = "#090e1a"
+secondaryBackgroundColor = "#0f172a"
+textColor = "#f8fafc"
+borderColor = "#1e293b"
+baseRadius = "8px"
+buttonRadius = "8px"
+paddingTop = "1.5rem"
+paddingBottom = "2.5rem"
+showSidebarBorder = true
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"

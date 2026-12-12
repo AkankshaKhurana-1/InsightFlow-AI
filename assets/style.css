@@ -1,0 +1,471 @@
+/* InsightFlow AI - Premium Dark Navy & Light SaaS Design System */
+
+/* Main application background & text */
+html,
+body,
+.stApp {
+    background-color: var(--bg-app);
+    color: var(--text-primary);
+}
+
+/* Transparent top header bar so theme background shows cleanly without hiding nav */
+header[data-testid="stHeader"] {
+    background-color: transparent;
+}
+
+header[data-testid="stHeader"] button,
+header[data-testid="stHeader"] svg {
+    color: var(--text-primary);
+}
+
+/* Sidebar styling & navigation links */
+.stApp [data-testid="stSidebar"] {
+    background-color: var(--bg-sidebar);
+    border-right: 1px solid var(--border-color);
+}
+
+.stApp [data-testid="stSidebar"] [data-testid="stMarkdownContainer"] *,
+.stApp [data-testid="stSidebar"] [data-testid="stWidgetLabel"] *,
+.stApp [data-testid="stSidebar"] [data-testid="stRadio"] *,
+.stApp [data-testid="stSidebar"] [data-testid="stSidebarNav"] a,
+.stApp [data-testid="stSidebar"] [data-testid="stSidebarNav"] span {
+    color: var(--text-primary);
+}
+
+.stApp [data-testid="stSidebar"] [data-testid="stSidebarNav"] a {
+    border-radius: 8px;
+    transition: background-color 0.15s ease;
+}
+
+.stApp [data-testid="stSidebar"] [data-testid="stSidebarNav"] a:hover {
+    background-color: var(--bg-hover);
+}
+
+.stApp [data-testid="stSidebar"] [data-testid="stSidebarNav"] a[aria-current="page"] {
+    background-color: var(--accent-soft);
+    border: 1px solid var(--accent-border);
+}
+
+.stApp [data-testid="stSidebar"] [data-testid="stSidebarNav"] a[aria-current="page"] span {
+    color: var(--accent-text);
+    font-weight: 600;
+}
+
+.stApp [data-testid="stSidebar"] [data-testid="stCaptionContainer"] * {
+    color: var(--text-secondary);
+}
+
+/* Consistent typography across main canvas */
+.stApp h1,
+.stApp h2,
+.stApp h3,
+.stApp h4,
+.stApp h5,
+.stApp h6,
+.stApp [data-testid="stHeading"] *,
+.stApp [data-testid="stMarkdownContainer"],
+.stApp [data-testid="stMarkdownContainer"] *,
+.stApp [data-testid="stText"],
+.stApp [data-testid="stWidgetLabel"],
+.stApp [data-testid="stWidgetLabel"] *,
+.stApp [data-testid="stCheckbox"] *,
+.stApp [data-testid="stRadio"] *,
+.stApp [data-testid="stSlider"] *,
+.stApp [data-testid="stSliderThumbValue"],
+.stApp [data-testid="stSliderTickBar"] * {
+    color: var(--text-primary);
+}
+
+.stApp h1,
+.stApp h2,
+.stApp h3,
+.stApp h4 {
+    letter-spacing: -0.02em;
+}
+
+.stApp [data-testid="stMarkdownContainer"] code {
+    background-color: var(--bg-hover);
+    color: var(--accent-text);
+    padding: 0.12rem 0.38rem;
+    border-radius: 5px;
+}
+
+.stApp [data-testid="stCaptionContainer"],
+.stApp [data-testid="stCaptionContainer"] *,
+.stApp [data-testid="stCaptionContainer"] [data-testid="stMarkdownContainer"] * {
+    color: var(--text-secondary);
+}
+
+/* SaaS Hero Section */
+.stApp .hero-card {
+    background: var(--bg-hero);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 2.25rem 2rem;
+    margin-bottom: 1.5rem;
+    box-shadow: var(--card-shadow);
+    backdrop-filter: blur(8px);
+}
+
+.stApp .hero-title {
+    color: var(--text-primary);
+    font-size: 2.35rem;
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.03em;
+    margin: 0.5rem 0 0.75rem 0;
+}
+
+.stApp .hero-subtitle {
+    color: var(--text-secondary);
+    font-size: 1.05rem;
+    line-height: 1.55;
+    max-width: 720px;
+    margin: 0;
+}
+
+/* Status Pill */
+.stApp [data-testid="stMarkdownContainer"] .status-pill,
+.stApp .status-pill,
+.stApp [data-testid="stMarkdownContainer"] .accent-badge,
+.stApp .accent-badge {
+    display: inline-block;
+    background-color: var(--accent-soft);
+    color: var(--accent-text);
+    border: 1px solid var(--accent-border);
+    border-radius: 999px;
+    padding: 0.22rem 0.75rem;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    margin-bottom: 0.5rem;
+}
+
+/* Feature, Step, and Insight Cards */
+.stApp .feature-card,
+.stApp .step-card,
+.stApp .insight-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 1.2rem 1.25rem;
+    margin-bottom: 0.85rem;
+    box-shadow: var(--card-shadow);
+    backdrop-filter: blur(6px);
+    transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.stApp .feature-card:hover,
+.stApp .step-card:hover {
+    border-color: var(--accent-blue);
+}
+
+.stApp .feature-card h3,
+.stApp .step-card h3,
+.stApp .insight-card h3 {
+    color: var(--text-primary);
+    margin: 0 0 0.4rem 0;
+    font-size: 1.02rem;
+    font-weight: 600;
+}
+
+.stApp .feature-card p,
+.stApp .step-card p,
+.stApp .insight-card p {
+    color: var(--text-secondary);
+    margin: 0;
+    font-size: 0.9rem;
+    line-height: 1.48;
+}
+
+.stApp .step-number {
+    display: inline-block;
+    color: var(--accent-text);
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-bottom: 0.4rem;
+}
+
+/* Compact KPI cards */
+.stApp .kpi-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-top: 2px solid var(--accent-blue);
+    border-radius: 10px;
+    padding: 1rem 1.1rem;
+    margin-bottom: 0.75rem;
+    box-shadow: var(--card-shadow);
+    backdrop-filter: blur(6px);
+}
+
+.stApp .kpi-card .kpi-label {
+    color: var(--text-secondary);
+    font-size: 0.76rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.35rem;
+}
+
+.stApp .kpi-card .kpi-value {
+    color: var(--text-primary);
+    font-size: 1.65rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.stApp .kpi-card .kpi-subtext {
+    color: var(--accent-text);
+    font-size: 0.78rem;
+    margin-top: 0.25rem;
+}
+
+/* File info banner */
+.stApp .file-info-bar {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-left: 3px solid var(--accent-blue);
+    border-radius: 8px;
+    padding: 0.85rem 1.1rem;
+    margin: 0.75rem 0 1rem 0;
+    color: var(--text-primary);
+    font-size: 0.9rem;
+    box-shadow: var(--card-shadow);
+}
+
+.stApp .file-info-bar strong {
+    color: var(--text-primary);
+}
+
+/* Sidebar brand block */
+.stApp .sidebar-brand {
+    padding: 0.25rem 0 0.5rem 0;
+}
+
+.stApp .sidebar-brand-title {
+    color: var(--text-primary);
+    font-size: 1.15rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin: 0;
+}
+
+.stApp .sidebar-brand-subtitle {
+    color: var(--text-secondary);
+    font-size: 0.82rem;
+    margin: 0.1rem 0 0 0;
+}
+
+/* Footer */
+.stApp .saas-footer {
+    border-top: 1px solid var(--border-color);
+    margin-top: 2rem;
+    padding-top: 1.25rem;
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+/* Native bordered containers, DataFrames & Expanders */
+.stApp div[data-testid="stVerticalBlockBorderWrapper"] {
+    border-color: var(--border-color);
+    background-color: var(--bg-card);
+    border-radius: 10px;
+    box-shadow: var(--card-shadow);
+}
+
+.stApp div[data-testid="stDataFrame"] {
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    box-shadow: var(--card-shadow);
+}
+
+.stApp div[data-testid="stExpander"] {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+}
+
+.stApp div[data-testid="stExpander"] summary,
+.stApp div[data-testid="stExpander"] summary *,
+.stApp div[data-testid="stExpander"] summary svg {
+    color: var(--text-primary);
+}
+
+/* Inputs, Selectboxes, Segmented Controls & File Uploader */
+.stApp div[data-baseweb="select"] > div,
+.stApp div[data-baseweb="input"] > div,
+.stApp div[data-testid="stFileUploaderDropzone"] {
+    background-color: var(--bg-input);
+    border-color: var(--border-color);
+    color: var(--text-primary);
+}
+
+.stApp div[data-baseweb="select"] *,
+.stApp div[data-baseweb="input"] input,
+.stApp div[data-testid="stFileUploaderDropzone"] *,
+.stApp div[data-testid="stFileUploaderFile"] * {
+    color: var(--text-primary);
+}
+
+.stApp div[data-baseweb="input"] input::placeholder {
+    color: var(--text-secondary);
+    opacity: 0.85;
+}
+
+.stApp div[data-testid="stFileUploaderDropzoneInstructions"] small {
+    color: var(--text-secondary);
+}
+
+/* Segmented control & Pills */
+.stApp div[data-baseweb="button-group"] button {
+    background-color: var(--bg-input);
+    border-color: var(--border-color);
+    color: var(--text-primary);
+}
+
+.stApp div[data-baseweb="button-group"] button * {
+    color: var(--text-primary);
+}
+
+.stApp div[data-baseweb="button-group"] button[aria-checked="true"],
+.stApp div[data-baseweb="button-group"] button[aria-pressed="true"] {
+    background-color: var(--accent-blue);
+    border-color: var(--accent-blue);
+    color: #ffffff;
+}
+
+.stApp div[data-baseweb="button-group"] button[aria-checked="true"] *,
+.stApp div[data-baseweb="button-group"] button[aria-pressed="true"] * {
+    color: #ffffff;
+}
+
+/* Selected multiselect tags */
+.stApp span[data-baseweb="tag"] {
+    background-color: var(--accent-blue);
+    color: #ffffff;
+}
+
+.stApp span[data-baseweb="tag"] span,
+.stApp span[data-baseweb="tag"] svg {
+    color: #ffffff;
+}
+
+/* Dropdown & calendar popovers (rendered at document root outside .stApp) */
+body div[data-baseweb="popover"],
+body div[data-baseweb="popover"] > div,
+body ul[role="listbox"],
+body div[data-baseweb="calendar"] {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    color: var(--text-primary);
+}
+
+body div[data-baseweb="popover"] *,
+body li[role="option"],
+body li[role="option"] * {
+    color: var(--text-primary);
+}
+
+body li[role="option"]:hover,
+body li[role="option"][aria-selected="true"] {
+    background-color: var(--accent-soft);
+}
+
+/* Tabs */
+.stApp button[data-baseweb="tab"] * {
+    color: var(--text-secondary);
+}
+
+.stApp button[data-baseweb="tab"][aria-selected="true"] * {
+    color: var(--accent-text);
+}
+
+.stApp button[data-baseweb="tab"][aria-selected="true"] {
+    border-bottom-color: var(--accent-blue);
+}
+
+/* Secondary & download buttons */
+.stApp button[data-testid^="stBaseButton-secondary"],
+.stApp div[data-testid="stDownloadButton"] button,
+.stApp div[data-testid="stFileUploaderDropzone"] button,
+.stApp div[data-testid="stPopover"] button {
+    background-color: var(--bg-surface);
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.stApp button[data-testid^="stBaseButton-secondary"] *,
+.stApp button[data-testid^="stBaseButton-secondary"] [data-testid="stMarkdownContainer"] *,
+.stApp div[data-testid="stDownloadButton"] button *,
+.stApp div[data-testid="stDownloadButton"] button [data-testid="stMarkdownContainer"] *,
+.stApp div[data-testid="stFileUploaderDropzone"] button *,
+.stApp div[data-testid="stPopover"] button * {
+    color: var(--text-primary);
+}
+
+.stApp button[data-testid^="stBaseButton-secondary"]:hover,
+.stApp div[data-testid="stDownloadButton"] button:hover,
+.stApp div[data-testid="stFileUploaderDropzone"] button:hover,
+.stApp div[data-testid="stPopover"] button:hover {
+    border-color: var(--accent-blue);
+    background-color: var(--accent-soft);
+}
+
+/* Primary blue buttons always keep crisp white text */
+.stApp button[data-testid^="stBaseButton-primary"] {
+    background-color: var(--accent-blue);
+    color: #ffffff;
+    border: 1px solid var(--accent-blue);
+}
+
+.stApp button[data-testid^="stBaseButton-primary"] *,
+.stApp button[data-testid^="stBaseButton-primary"] [data-testid="stMarkdownContainer"] * {
+    color: #ffffff;
+}
+
+/* Alerts keep crisp readable backgrounds and text in both themes */
+.stApp div[data-testid="stAlert"],
+.stApp div[data-testid="stAlertContainer"] {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    border-left: 3px solid var(--accent-blue);
+    border-radius: 8px;
+    color: var(--text-primary);
+}
+
+.stApp div[data-testid="stAlert"] *,
+.stApp div[data-testid="stAlertContainer"] *,
+.stApp div[data-testid="stAlertContainer"] [data-testid="stMarkdownContainer"] * {
+    color: var(--text-primary);
+}
+
+/* Chat messages */
+.stApp div[data-testid="stChatMessage"] {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 0.85rem 1rem;
+    margin-bottom: 0.75rem;
+}
+
+/* JSON and Code blocks */
+.stApp div[data-testid="stJson"],
+.stApp div[data-testid="stCode"] {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 0.5rem;
+    color: var(--text-primary);
+}
+
+.stApp div[data-testid="stJson"] span,
+.stApp div[data-testid="stCode"] code {
+    color: var(--text-primary);
+}

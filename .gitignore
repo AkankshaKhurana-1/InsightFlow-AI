@@ -1,0 +1,28 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Local data and database files
+data/*.csv
+!data/sample_sales.csv
+data/*.xlsx
+data/*.xls
+*.db
+*.sqlite
+*.sqlite3
+
+# macOS and IDE files
+.DS_Store
+.vscode/
+.idea/

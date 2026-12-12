@@ -1,0 +1,166 @@
+Order ID,Order Date,Product,Category,Region,Sales,Quantity,Profit,Customer Segment
+ORD-1001,2025-11-28,Standing Desk Pro,Furniture,North,2678.06,5.0,303.93,Consumer
+ORD-1002,2025-02-26,Whiteboard Marker Pack,Office Supplies,North,108.3,7.0,11.1,Consumer
+ORD-1003,2025-05-04,Premium Copy Paper Box,Office Supplies,North,204.44,4.0,50.77,Consumer
+ORD-1004,2025-08-07,Wireless Mechanical Keyboard,Technology,West,792.3,5.0,64.62,Consumer
+ORD-1005,2025-03-27,Document Shredder,Office Supplies,West,605.23,5.0,,Small Business
+ORD-1006,2025-06-26,Standing Desk Pro,Furniture,North,1110.92,2.0,180.58,Small Business
+ORD-1007,2025-05-20,Ergonomic Office Chair,Furniture,West,730.84,2.0,124.86,Consumer
+ORD-1008,2025-10-14,27-inch 4K Monitor,Technology,East,1783.1,4.0,162.26,Consumer
+ORD-1009,2025-05-01,27-inch 4K Monitor,Technology,North,809.79,2.0,152.9,Corporate
+ORD-1010,2025-07-10,Conference Table,Furniture,East,3741.75,4.0,929.59,Small Business
+ORD-1011,2025-12-20,Whiteboard Marker Pack,Office Supplies,North,54.55,3.0,7.57,Consumer
+ORD-1012,2025-08-29,Noise-Canceling Headset,Technology,East,1978.31,9.0,312.23,Consumer
+ORD-1013,2025-02-02,Wireless Mechanical Keyboard,Technology,North,18950.0,7.0,4120.5,Small Business
+ORD-1014,2025-10-22,Document Shredder,Office Supplies,East,1046.18,8.0,313.32,Corporate
+ORD-1015,2025-08-27,Conference Table,Furniture,East,3821.65,4.0,800.08,Corporate
+ORD-1016,2025-10-31,Noise-Canceling Headset,Technology,West,1103.23,4.0,124.89,Small Business
+ORD-1017,2025-09-14,Standing Desk Pro,Furniture,North,1806.53,3.0,487.94,Corporate
+ORD-1018,2025-08-09,Executive Notebook Set,Office Supplies,,230.44,7.0,44.32,Small Business
+ORD-1019,2025-05-13,Premium Copy Paper Box,Office Supplies,North,101.23,2.0,21.14,Consumer
+ORD-1020,2025-05-21,Whiteboard Marker Pack,Office Supplies,East,88.24,5.0,16.67,Corporate
+ORD-1021,2025-05-19,Premium Copy Paper Box,Office Supplies,South,106.67,2.0,16.17,Consumer
+ORD-1022,2025-11-28,Premium Copy Paper Box,Office Supplies,South,310.68,6.0,65.07,Corporate
+ORD-1023,2025-10-03,Ergonomic Office Chair,Furniture,East,282.74,1.0,47.25,Small Business
+ORD-1024,2025-06-11,Wireless Mechanical Keyboard,Technology,North,1644.42,10.0,165.36,Corporate
+ORD-1025,2025-09-10,Standing Desk Pro,Furniture,South,5262.01,8.0,629.5,Corporate
+ORD-1026,2025-10-02,Executive Notebook Set,Office Supplies,West,310.05,9.0,76.14,Corporate
+ORD-1027,2025-06-13,Noise-Canceling Headset,Technology,East,2128.56,9.0,296.93,Small Business
+ORD-1028,2025-02-06,USB-C Docking Station,Technology,North,1571.55,9.0,208.78,Consumer
+ORD-1029,2025-02-10,Document Shredder,Office Supplies,North,302.84,2.0,86.71,Corporate
+ORD-1030,2025-02-10,Premium Copy Paper Box,Office Supplies,South,351.08,8.0,39.23,Small Business
+ORD-1031,2025-10-24,Executive Notebook Set,Office Supplies,West,279.62,8.0,35.15,Corporate
+ORD-1032,2025-02-23,Whiteboard Marker Pack,Office Supplies,West,122.64,7.0,35.24,Small Business
+ORD-1033,2025-02-01,Whiteboard Marker Pack,Office Supplies,North,134.63,7.0,36.64,Corporate
+ORD-1034,2025-03-01,Wireless Mechanical Keyboard,Technology,South,1284.88,9.0,232.89,
+ORD-1035,2025-05-27,Laser Printer Compact,Technology,South,2709.17,8.0,773.28,Corporate
+ORD-1036,2025-02-24,Ergonomic Office Chair,Furniture,North,1151.86,4.0,226.4,Corporate
+ORD-1037,2025-04-24,Noise-Canceling Headset,Technology,North,1429.09,7.0,248.23,Corporate
+ORD-1038,2025-08-25,27-inch 4K Monitor,Technology,West,3963.56,9.0,780.03,Consumer
+ORD-1039,2025-04-12,27-inch 4K Monitor,Technology,South,4497.03,10.0,425.55,Corporate
+ORD-1040,2025-06-14,Ergonomic Office Chair,Furniture,North,2562.19,8.0,729.33,Consumer
+ORD-1041,2025-03-26,Ergonomic Office Chair,Furniture,North,658.25,2.0,159.33,Corporate
+ORD-1042,2025-05-05,Noise-Canceling Headset,Technology,North,982.73,4.0,87.99,Consumer
+ORD-1043,2025-02-15,Noise-Canceling Headset,Technology,East,1008.88,4.0,156.78,Small Business
+ORD-1044,2025-05-20,Noise-Canceling Headset,Technology,South,1184.6,5.0,358.89,Consumer
+ORD-1045,2025-02-11,Ergonomic Office Chair,Furniture,West,3676.25,10.0,358.74,Consumer
+ORD-1046,2025-04-24,Premium Copy Paper Box,Office Supplies,East,320.91,6.0,93.39,Corporate
+ORD-1047,2025-07-13,27-inch 4K Monitor,Technology,South,4010.81,9.0,909.66,Small Business
+ORD-1048,2025-12-05,Premium Copy Paper Box,Office Supplies,North,406.0,9.0,97.12,Consumer
+ORD-1049,2025-03-14,27-inch 4K Monitor,Technology,North,3389.28,9.0,500.33,Corporate
+ORD-1050,2025-04-22,Document Shredder,Office Supplies,East,676.1,5.0,94.84,Corporate
+ORD-1051,2025-01-31,Standing Desk Pro,Furniture,West,493.62,1.0,130.84,Small Business
+ORD-1052,2025-11-27,27-inch 4K Monitor,Technology,South,3412.09,8.0,623.2,Consumer
+ORD-1053,2025-01-09,Standing Desk Pro,Furniture,North,,3.0,494.4,Consumer
+ORD-1054,2025-10-30,Premium Copy Paper Box,Office Supplies,South,124.21,3.0,20.81,Small Business
+ORD-1055,2025-01-25,USB-C Docking Station,Technology,South,798.06,4.0,131.59,Consumer
+ORD-1056,2025-10-18,Noise-Canceling Headset,Technology,South,822.86,3.0,225.95,Corporate
+ORD-1057,2025-08-04,Ergonomic Office Chair,Furniture,South,2082.65,6.0,372.4,Consumer
+ORD-1058,2025-12-13,Document Shredder,Office Supplies,South,439.92,3.0,46.61,Small Business
+ORD-1059,2025-01-24,Laser Printer Compact,Technology,South,2368.15,8.0,655.81,Corporate
+ORD-1060,2025-05-01,Wireless Mechanical Keyboard,Technology,North,562.33,4.0,82.59,Consumer
+ORD-1061,2025-02-09,27-inch 4K Monitor,Technology,East,3666.24,9.0,1156.61,Consumer
+ORD-1062,2025-10-06,USB-C Docking Station,Technology,North,858.39,5.0,266.97,Corporate
+ORD-1063,2025-05-20,Ergonomic Office Chair,Furniture,North,2136.3,7.0,574.12,Consumer
+ORD-1064,2025-08-16,Executive Notebook Set,Office Supplies,North,290.25,10.0,26.31,Small Business
+ORD-1065,2025-08-16,Ergonomic Office Chair,Furniture,South,24500.0,45.0,467.11,Small Business
+ORD-1066,2025-06-23,Executive Notebook Set,Office Supplies,East,68.22,2.0,10.37,Consumer
+ORD-1067,2025-06-12,Whiteboard Marker Pack,Office Supplies,West,133.45,7.0,28.43,Small Business
+ORD-1068,2025-04-13,Noise-Canceling Headset,Technology,West,744.95,3.0,113.4,Consumer
+ORD-1069,2025-10-12,Ergonomic Office Chair,Furniture,East,1253.08,4.0,274.67,Small Business
+ORD-1070,2025-12-06,USB-C Docking Station,Technology,West,1600.09,8.0,324.31,Small Business
+ORD-1071,2025-04-01,Whiteboard Marker Pack,Office Supplies,North,169.96,9.0,38.86,Small Business
+ORD-1072,2025-02-21,Wireless Mechanical Keyboard,Technology,East,518.64,4.0,47.24,Corporate
+ORD-1073,2025-09-05,Executive Notebook Set,Office Supplies,North,249.95,7.0,54.53,Small Business
+ORD-1074,2025-07-20,Laser Printer Compact,Technology,West,973.54,3.0,79.18,Corporate
+ORD-1075,2025-02-28,Noise-Canceling Headset,Technology,South,2137.03,9.0,456.85,Corporate
+ORD-1076,2025-03-08,Laser Printer Compact,Technology,South,3198.37,9.0,712.94,Small Business
+ORD-1077,2025-08-19,Executive Notebook Set,Office Supplies,West,286.51,8.0,74.06,Consumer
+ORD-1078,2025-09-05,Laser Printer Compact,Technology,East,1673.6,5.0,343.28,Corporate
+ORD-1079,2025-11-21,Wireless Mechanical Keyboard,Technology,East,308.58,2.0,42.05,Small Business
+ORD-1080,2025-06-25,USB-C Docking Station,Technology,North,524.05,3.0,,Corporate
+ORD-1081,2025-04-24,Standing Desk Pro,Furniture,West,3524.49,6.0,633.65,Small Business
+ORD-1082,2025-04-20,Noise-Canceling Headset,Technology,West,265.68,1.0,70.07,Consumer
+ORD-1083,2025-07-18,Laser Printer Compact,Technology,North,1667.87,5.0,475.06,Small Business
+ORD-1084,2025-08-07,Premium Copy Paper Box,Office Supplies,South,178.92,4.0,35.17,Small Business
+ORD-1085,2025-07-23,USB-C Docking Station,Technology,West,628.23,3.0,188.9,Consumer
+ORD-1086,2025-11-19,Premium Copy Paper Box,Office Supplies,North,489.27,10.0,42.32,Small Business
+ORD-1087,2025-11-30,Noise-Canceling Headset,Technology,South,622.86,3.0,106.5,Small Business
+ORD-1088,2025-04-23,Laser Printer Compact,Technology,East,2025.65,7.0,624.49,Small Business
+ORD-1089,2025-08-08,27-inch 4K Monitor,Technology,North,451.38,1.0,41.75,Small Business
+ORD-1090,2025-07-03,Wireless Mechanical Keyboard,Technology,North,156.06,1.0,48.05,Consumer
+ORD-1091,2025-04-17,Ergonomic Office Chair,Furniture,South,952.39,3.0,102.34,Corporate
+ORD-1092,2025-04-26,Laser Printer Compact,Technology,East,959.54,3.0,-1240.75,Small Business
+ORD-1093,2025-03-04,Conference Table,Furniture,East,7633.56,10.0,1182.21,Corporate
+ORD-1094,2025-12-17,Noise-Canceling Headset,Technology,West,837.89,4.0,205.91,Consumer
+ORD-1095,2025-11-22,Wireless Mechanical Keyboard,Technology,North,801.19,5.0,179.55,Consumer
+ORD-1096,2025-03-07,Executive Notebook Set,Office Supplies,North,281.81,9.0,47.61,Small Business
+ORD-1097,2025-09-21,Whiteboard Marker Pack,Office Supplies,East,138.18,7.0,14.55,Corporate
+ORD-1098,2025-07-09,Whiteboard Marker Pack,Office Supplies,West,52.95,3.0,13.56,Consumer
+ORD-1099,2025-12-04,27-inch 4K Monitor,Technology,West,3227.3,7.0,717.09,Small Business
+ORD-1100,2025-06-19,Wireless Mechanical Keyboard,Technology,North,1070.86,8.0,205.1,Small Business
+ORD-1101,2025-11-13,Whiteboard Marker Pack,Office Supplies,West,17.97,1.0,2.84,Small Business
+ORD-1102,2025-09-11,Wireless Mechanical Keyboard,Technology,East,812.49,6.0,181.25,Small Business
+ORD-1103,2025-05-26,Premium Copy Paper Box,Office Supplies,North,168.13,4.0,42.51,Consumer
+ORD-1104,2025-09-12,Premium Copy Paper Box,Office Supplies,South,400.81,8.0,79.28,Consumer
+ORD-1105,2025-01-13,Standing Desk Pro,Furniture,,4293.6,7.0,659.02,Corporate
+ORD-1106,2025-10-29,USB-C Docking Station,Technology,West,1629.85,9.0,520.23,Consumer
+ORD-1107,2025-10-13,USB-C Docking Station,Technology,East,1415.54,8.0,198.65,Consumer
+ORD-1108,2025-03-07,Document Shredder,Office Supplies,South,289.67,2.0,89.28,Small Business
+ORD-1109,2025-12-24,Conference Table,Furniture,South,6642.6,8.0,1471.34,Corporate
+ORD-1110,2025-09-30,Executive Notebook Set,Office Supplies,East,120.18,4.0,20.02,Corporate
+ORD-1111,2025-06-08,Ergonomic Office Chair,Furniture,South,365.53,1.0,77.79,Small Business
+ORD-1112,2025-03-10,Whiteboard Marker Pack,Office Supplies,West,18.4,1.0,3.54,Corporate
+ORD-1113,2025-08-18,USB-C Docking Station,Technology,South,1075.7,5.0,209.39,Corporate
+ORD-1114,2025-02-07,Noise-Canceling Headset,Technology,West,2493.2,10.0,231.53,Corporate
+ORD-1115,2025-03-22,Executive Notebook Set,Office Supplies,East,113.35,4.0,29.86,Corporate
+ORD-1116,2025-11-11,Executive Notebook Set,Office Supplies,South,15.0,80.0,41.1,Consumer
+ORD-1117,2025-11-02,Noise-Canceling Headset,Technology,East,2083.37,10.0,646.73,Consumer
+ORD-1118,2025-02-24,Wireless Mechanical Keyboard,Technology,South,260.16,2.0,31.67,Small Business
+ORD-1119,2025-02-12,Conference Table,Furniture,North,7524.5,8.0,1450.57,Small Business
+ORD-1120,2025-01-21,Wireless Mechanical Keyboard,Technology,East,769.15,5.0,145.34,Consumer
+ORD-1121,2025-12-22,Wireless Mechanical Keyboard,Technology,East,1520.11,10.0,462.24,Consumer
+ORD-1122,2025-08-10,Standing Desk Pro,Furniture,South,1953.19,3.0,543.75,Consumer
+ORD-1123,2025-02-10,Ergonomic Office Chair,Furniture,South,3439.0,10.0,744.92,Small Business
+ORD-1124,2025-06-01,Laser Printer Compact,Technology,North,1642.88,5.0,503.12,Small Business
+ORD-1125,2025-09-18,Premium Copy Paper Box,Office Supplies,West,98.82,2.0,29.0,Small Business
+ORD-1126,2025-06-19,Executive Notebook Set,Office Supplies,East,58.8,2.0,14.22,Corporate
+ORD-1127,2025-10-26,Executive Notebook Set,Office Supplies,North,163.66,5.0,43.07,Consumer
+ORD-1128,2025-04-04,Laser Printer Compact,Technology,West,1068.65,3.0,197.29,Small Business
+ORD-1129,2025-09-13,Standing Desk Pro,Furniture,West,3856.97,,928.88,Small Business
+ORD-1130,2025-03-28,USB-C Docking Station,Technology,West,1423.43,8.0,436.77,Consumer
+ORD-1131,2025-10-13,Ergonomic Office Chair,Furniture,West,1777.38,6.0,191.64,Corporate
+ORD-1132,2025-07-30,Premium Copy Paper Box,Office Supplies,North,427.07,9.0,39.72,Consumer
+ORD-1133,2025-09-27,USB-C Docking Station,Technology,West,1638.56,8.0,211.13,Consumer
+ORD-1134,2025-10-13,Conference Table,Furniture,East,6311.37,8.0,1978.96,Small Business
+ORD-1135,2025-11-12,Wireless Mechanical Keyboard,Technology,South,1114.6,9.0,198.31,Small Business
+ORD-1136,2025-04-30,Standing Desk Pro,Furniture,West,1739.15,3.0,438.24,Corporate
+ORD-1137,2025-09-22,Document Shredder,Office Supplies,East,1235.6,8.0,171.12,Small Business
+ORD-1138,2025-10-14,Conference Table,Furniture,West,8922.0,10.0,2596.64,Corporate
+ORD-1139,2025-02-09,27-inch 4K Monitor,Technology,West,3515.97,9.0,283.44,Small Business
+ORD-1140,2025-06-06,Executive Notebook Set,Office Supplies,West,258.96,8.0,42.17,Corporate
+ORD-1141,2025-10-14,Premium Copy Paper Box,Office Supplies,West,319.93,6.0,100.9,Small Business
+ORD-1142,2025-05-07,Executive Notebook Set,Office Supplies,West,193.33,7.0,50.02,Corporate
+ORD-1143,2025-07-19,Noise-Canceling Headset,Technology,South,213.09,1.0,66.42,Small Business
+ORD-1144,2025-06-23,Standing Desk Pro,Furniture,West,5862.75,9.0,490.61,Corporate
+ORD-1145,2025-03-19,Noise-Canceling Headset,Technology,South,2082.16,8.0,299.01,Corporate
+ORD-1146,2025-11-20,Document Shredder,Office Supplies,West,298.49,2.0,84.94,Consumer
+ORD-1147,2025-10-05,Noise-Canceling Headset,Technology,East,2134.49,8.0,189.15,Consumer
+ORD-1148,2025-02-09,Wireless Mechanical Keyboard,Technology,East,284.26,2.0,29.46,Corporate
+ORD-1149,2025-11-25,Document Shredder,Office Supplies,North,428.57,3.0,127.21,Small Business
+ORD-1150,2025-01-28,,Technology,North,1097.2,6.0,126.11,Small Business
+ORD-1151,2025-10-03,Noise-Canceling Headset,Technology,South,629.06,3.0,181.8,Corporate
+ORD-1152,2025-11-18,Whiteboard Marker Pack,Office Supplies,South,160.73,10.0,30.65,Small Business
+ORD-1153,2025-05-15,Laser Printer Compact,Technology,East,347.1,1.0,66.53,Consumer
+ORD-1154,2025-06-01,Whiteboard Marker Pack,Office Supplies,South,163.23,8.0,51.75,Corporate
+ORD-1155,2025-06-07,Whiteboard Marker Pack,Office Supplies,West,88.83,5.0,13.55,Consumer
+ORD-1156,2025-07-20,Laser Printer Compact,Technology,North,2216.82,7.0,483.17,Corporate
+ORD-1157,2025-06-05,Ergonomic Office Chair,Furniture,West,326.33,1.0,79.82,Small Business
+ORD-1158,2025-01-30,Executive Notebook Set,Office Supplies,West,132.11,4.0,21.74,Small Business
+ORD-1159,2025-11-26,Wireless Mechanical Keyboard,Technology,East,451.74,3.0,134.08,Consumer
+ORD-1160,2025-12-01,Ergonomic Office Chair,Furniture,East,327.64,1.0,83.8,Small Business
+ORD-1161,2025-02-20,27-inch 4K Monitor,Technology,East,2653.91,7.0,296.49,Consumer
+ORD-1003,2025-05-04,Premium Copy Paper Box,Office Supplies,North,204.44,4.0,50.77,Consumer
+ORD-1020,2025-05-21,Whiteboard Marker Pack,Office Supplies,East,88.24,5.0,16.67,Corporate
+ORD-1045,2025-02-11,Ergonomic Office Chair,Furniture,West,3676.25,10.0,358.74,Consumer
+ORD-1089,2025-08-08,27-inch 4K Monitor,Technology,North,451.38,1.0,41.75,Small Business
